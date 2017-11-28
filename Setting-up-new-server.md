@@ -1,0 +1,1 @@
+Install and run [lynis](https://cisofy.com/downloads/lynis/)
